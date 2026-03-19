@@ -1,0 +1,25 @@
+.container {
+  background-color: black;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  background-color: red;
+  color: rgb(214, 214, 58);
+ border: 0px;
+ border-radius: 10px;
+ padding: 20px 50px;
+ font-size: 20px;
+ font-weight: 700;
+}
+
+.text {
+  color: white;
+  font-weight: 600;
+  font-size: 25px;
+}
